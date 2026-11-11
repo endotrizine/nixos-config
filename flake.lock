@@ -286,6 +286,26 @@
         "type": "github"
       }
     },
+    "happ": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1790409447,
+        "narHash": "sha256-7MEqSennDnUxp9fhP+SuwURk19ZwXmVqlWXWXQM2tQU=",
+        "owner": "NonExistPlayer",
+        "repo": "happ.nix",
+        "rev": "88dd973240abf6773358769ef810fd72f9599c87",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NonExistPlayer",
+        "repo": "happ.nix",
+        "type": "github"
+      }
+    },
     "helium-flake": {
       "inputs": {
         "nixpkgs": [
@@ -631,6 +651,7 @@
         "devenv": "devenv",
         "flake-parts": "flake-parts_2",
         "flclashx": "flclashx",
+        "happ": "happ",
         "helium-flake": "helium-flake",
         "home-manager": "home-manager",
         "import-tree": "import-tree",

@@ -8,7 +8,10 @@
     import-tree.url = "github:vic/import-tree";
 
     catppuccin.url = "github:catppuccin/nix";
-
+    happ = {
+      url = "github:NonExistPlayer/happ.nix";
+      inputs.nixpkgs.follows = "nixpkgs"; # optional
+    };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";

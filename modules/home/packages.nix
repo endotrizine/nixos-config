@@ -103,11 +103,11 @@
         glow
         frogmouth
         tailscale
-        wine
-
+        #pkgs.wineWowPackages.stable
         # Terminals
         kitty
         ghostty
+        wine
 
         # File managers
         nautilus

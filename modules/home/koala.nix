@@ -12,7 +12,6 @@
         Icon=koala-clash
         Terminal=false
         Categories=Network;
-        X-GNOME-Autostart-enabled=true
       '';
     };
 }

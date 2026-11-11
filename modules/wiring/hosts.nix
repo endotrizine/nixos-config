@@ -18,7 +18,7 @@ let
       modules = [
         config.flake.modules.nixos.common
         config.flake.modules.nixos."hosts/${hostName}"
-
+        inputs.happ.nixosModules.default
         inputs.catppuccin.nixosModules.catppuccin
         inputs.home-manager.nixosModules.home-manager
         inputs.koala-clash.nixosModules.default
