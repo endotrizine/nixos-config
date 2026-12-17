@@ -5,6 +5,7 @@ return {
   opts = {
     -- Rust, HTML/CSS и TypeScript приходят из astrocommunity-паков,
     -- C# обслуживает roslyn.nvim (см. csharp.lua).
-    servers = { "asm_lsp" },
+    servers = { "asm_lsp",
+      "css_variables", },
   },
 }

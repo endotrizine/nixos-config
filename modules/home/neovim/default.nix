@@ -28,6 +28,8 @@
 
           # C#: roslyn.nvim запускает сервер из nixpkgs
           roslyn-ls
+
+          css-variables-language-server
         ];
       };
 
