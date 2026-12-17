@@ -33,4 +33,8 @@
   ports = "ss -tulanp";
   hp = "nvim /etc/nixos/home/packages.nix";
   nixedit = "nvim /etc/nixos/";
+
+  # Положить devenv.nix + devenv.yaml для Laravel в текущую папку
+  # (шаблон: templates/laravel, регистрация: modules/templates.nix)
+  devenv-laravel = "nix flake init -t /etc/nixos#laravel";
 }

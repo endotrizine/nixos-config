@@ -102,7 +102,8 @@ overview {
 
 layout {
     // Gap between windows and from windows to screen edges (logical px).
-    gaps 15
+    gaps 7
+    
 
     // Transparent so iNiR's own wallpaper/backdrop shows through.
     background-color "transparent"
@@ -238,8 +239,8 @@ layout {
     // Top and bottom struts will simply add outer gaps in addition to the area occupied by
     // layer-shell panels and regular gaps.
     struts {
-        // left 64
-        // right 64
+        left 7
+        right 7
         // top 64
         // bottom 64
     }
