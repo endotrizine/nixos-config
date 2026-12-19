@@ -8,7 +8,6 @@
         enable = true;
         settings = {
           # Шрифт
-          font-family = "JetBrains Mono Nerd Font";
           font-size = 11;
 
           # Курсор и звук

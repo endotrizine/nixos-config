@@ -148,6 +148,7 @@
         ydotool
 
         # Theming / fonts
+        nerd-fonts.monaspace
         adw-gtk3
         capitaine-cursors
         bibata-cursors
