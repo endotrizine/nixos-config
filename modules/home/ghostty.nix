@@ -8,6 +8,7 @@
         enable = true;
         settings = {
           # Шрифт
+          font-family = "Monaspice Ne NFM";
           font-size = 11;
 
           # Курсор и звук
