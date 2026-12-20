@@ -1,4 +1,3 @@
-# было: system/settings/yggdrasil.nix
 { ... }:
 {
   flake.modules.nixos.common =

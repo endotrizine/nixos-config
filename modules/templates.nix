@@ -1,11 +1,3 @@
-# Flake-шаблоны проектов (nix flake init -t <этот-флейк>#<имя>).
-#
-# Сами файлы шаблонов лежат в ./templates (вне ./modules), иначе import-tree
-# попытался бы загрузить templates/*/devenv.nix как flake-parts модуль.
-#
-#   cd ~/projects/my-app
-#   nix flake init -t /etc/nixos#laravel     # или алиас: devenv-laravel
-#   devenv allow                             # доверять проекту для автоактивации
 { ... }:
 {
   flake.templates.laravel = {

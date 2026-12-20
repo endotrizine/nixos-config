@@ -1,17 +1,8 @@
-# было: home/packages.nix
-#
-# Юзерские CLI-тулзы и приложения (home-manager, home.packages).
-# Одинаковый
-# Системные/демон-пакеты — в modules/nixos/packages.nix
-# Пакеты только для одного хоста — в modules/hosts/<host>/*.nix
-
 { ... }:
 {
   flake.modules.homeManager.common =
     { pkgs, inputs, ... }:
     let
-      # Кастомный bottles: пересобираем FHS-окружение без openldap
-      # (штатный openldap падает на doCheck в этой связке).
       myBottles = pkgs.bottles.override {
         extraPkgs = pkgs: [ ];
         buildFHSEnv =
@@ -71,9 +62,6 @@
         sqlit-tui
         (pkgs.writeShellScriptBin "devtpl" (builtins.readFile ./assets/devtpl.sh))
         docker
-        # devenv из nixpkgs часто отстаёт от апстрима на дни/недели
-        # (бамп версии в nixpkgs делается вручную, не ботом).
-        # Берём напрямую из собственного flake проекта — всегда актуальная версия.
         inputs.devenv.packages.${pkgs.stdenv.system}.devenv
         gcc
         ghidra

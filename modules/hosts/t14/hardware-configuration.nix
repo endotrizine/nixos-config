@@ -1,4 +1,3 @@
-# было: hosts/t14/hardware-configuration.nix
 { ... }:
 {
   flake.modules.nixos."hosts/t14" =

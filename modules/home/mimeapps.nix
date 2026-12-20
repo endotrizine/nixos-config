@@ -1,23 +1,6 @@
-# было: home/settings/mimeapps.nix
 { ... }:
 {
   flake.modules.homeManager.common =
-    # home/settings/mimeapps.nix
-    #
-    # Дефолтные приложения по MIME-типам (~/.config/mimeapps.list).
-    # До этого файла xdg.mimeApps не было вообще — xdg-open/порталы
-    # открывали что попало (или ничего).
-    #
-    # nautilus остаётся установлен (home/packages.nix) как запасной/ручной
-    # вариант, но дефолт для директорий — yazi, запускаемый через свой
-    # .desktop (см. ниже).
-    #
-    # TUI-программы (yazi, nvim) не имеют собственного .desktop —
-    # GUI (браузер, nautilus) не умеет их запускать напрямую, поэтому
-    # каждая обёрнута в kitty через xdg.desktopEntries.
-    # Внутри yazi (Enter на файле) обёртка не нужна — там используются
-    # дефолтные openers, без похода через .desktop (см. home/settings/editor.nix).
-
     { ... }:
     {
       xdg.desktopEntries.yazi = {

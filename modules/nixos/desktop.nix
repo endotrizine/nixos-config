@@ -1,4 +1,3 @@
-# было: system/modules/desktop.nix
 { ... }:
 {
   flake.modules.nixos.common =
@@ -64,7 +63,6 @@
         default_dir=$HOME
       '';
 
-      # Создаем папку в ~/.config и линкуем туда конфиг
       systemd.tmpfiles.rules = [
         "d /home/endotrizine/.config/xdg-desktop-portal-termfilechooser 0755 endotrizine users -"
         "L+ /home/endotrizine/.config/xdg-desktop-portal-termfilechooser/config - - - - /etc/xdg/xdg-desktop-portal-termfilechooser/config"

@@ -1,4 +1,3 @@
-# было: home/settings/devenv.nix
 { ... }:
 {
   flake.modules.homeManager.common =

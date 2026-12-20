@@ -1,4 +1,3 @@
-# было: home/settings/koala.nix
 { ... }:
 {
   flake.modules.homeManager.common =

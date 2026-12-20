@@ -1,4 +1,3 @@
-# было: hosts/t14/system/settings/syncthing/default.nix
 { ... }:
 {
   flake.modules.nixos."hosts/t14" =

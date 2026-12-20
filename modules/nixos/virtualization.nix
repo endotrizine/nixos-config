@@ -1,4 +1,3 @@
-# было: system/modules/virtualization.nix
 { ... }:
 {
   flake.modules.nixos.common =

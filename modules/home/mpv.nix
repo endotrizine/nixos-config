@@ -1,4 +1,3 @@
-# было: home/settings/mpv.nix
 { ... }:
 {
   flake.modules.homeManager.common =

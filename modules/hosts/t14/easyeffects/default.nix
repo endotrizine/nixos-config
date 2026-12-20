@@ -1,4 +1,3 @@
-# было: hosts/t14/home/settings/easyeffects/default.nix
 { ... }:
 {
   flake.modules.homeManager."hosts/t14" =

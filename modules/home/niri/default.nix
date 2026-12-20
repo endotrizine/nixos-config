@@ -1,4 +1,3 @@
-# Общий конфиг Niri. Цвета подставляются из центральной Base16-темы.
 { ... }:
 {
   flake.modules.homeManager.common =

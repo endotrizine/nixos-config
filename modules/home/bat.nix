@@ -1,4 +1,3 @@
-# было: home/settings/bat.nix
 { ... }:
 {
   flake.modules.homeManager.common =

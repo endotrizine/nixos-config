@@ -1,4 +1,3 @@
-# было: home/settings/git.nix
 { ... }:
 {
   flake.modules.homeManager.common =

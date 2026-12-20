@@ -1,4 +1,3 @@
-# было: system/modules/graphics.nix
 { ... }:
 {
   flake.modules.nixos.common =

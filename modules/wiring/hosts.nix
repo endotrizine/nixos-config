@@ -1,8 +1,3 @@
-# Единственное место, где flake.modules.* превращается в реальные
-# nixosConfigurations. Это тот самый "escape hatch", который есть в любом
-# дендритик-конфиге — flake-parts сознательно не даёт встроенной опции
-# для инстанцирования конфигураций (см. github.com/mightyiam/dendritic,
-# discussion #3), так что этот файл пишется руками один раз.
 { config, inputs, ... }:
 let
   mkHost =

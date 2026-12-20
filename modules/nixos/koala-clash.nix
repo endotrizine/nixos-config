@@ -1,4 +1,3 @@
-# было: system/settings/koala-clash/default.nix
 { ... }:
 {
   flake.modules.nixos.common =

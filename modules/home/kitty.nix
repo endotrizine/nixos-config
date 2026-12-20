@@ -1,4 +1,3 @@
-# было: home/settings/kitty.nix
 { ... }:
 {
   flake.modules.homeManager.common =

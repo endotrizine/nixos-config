@@ -1,4 +1,3 @@
-# было: system/modules/nix-settings.nix
 { ... }:
 {
   flake.modules.nixos.common =

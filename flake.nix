@@ -14,7 +14,7 @@
     };
     happ = {
       url = "github:NonExistPlayer/happ.nix";
-      inputs.nixpkgs.follows = "nixpkgs"; # optional
+      inputs.nixpkgs.follows = "nixpkgs"; 
     };
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -35,8 +35,6 @@
     koala-clash.url = "github:endotrizine/koala-clash-nix";
     lazyvim.url = "github:pfassina/lazyvim-nix";
 
-    # Свой flake devenv — берём CLI напрямую из апстрима, чтобы не ждать,
-    # пока кто-то вручную забампает версию в nixpkgs (это не автоматика).
     devenv = {
       url = "github:cachix/devenv";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -49,13 +47,8 @@
       systems = [ "x86_64-linux" ];
 
       imports = [
-        # Даёт опцию flake.modules.<class>.<name> — основной механизм
-        # дендритик-паттерна (без этого импорта опция не существует).
         inputs.flake-parts.flakeModules.modules
 
-        # Рекурсивно подхватывает КАЖДЫЙ .nix файл из ./modules как
-        # отдельный flake-parts модуль. Новый файл — новая фича,
-        # ничего руками в imports дописывать не нужно.
         (inputs.import-tree ./modules)
       ];
     };

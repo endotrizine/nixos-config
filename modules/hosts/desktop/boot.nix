@@ -1,4 +1,3 @@
-# было: hosts/desktop/system/modules/boot.nix
 { ... }:
 {
   flake.modules.nixos."hosts/desktop" =
@@ -15,7 +14,6 @@
       };
 
 
-      # Анимированный логотип NixOS
       boot.plymouth = {
         enable = true;
         theme = "nixos-bgrt";

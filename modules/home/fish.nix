@@ -1,4 +1,3 @@
-# было: /tmp/fish-fixed.nix
 { ... }:
 {
   flake.modules.homeManager.common =

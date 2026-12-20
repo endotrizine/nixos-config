@@ -1,12 +1,6 @@
-# было: system/settings/flclashx/default.nix
 { ... }:
 {
   flake.modules.nixos.common =
-    # system/settings/flclashx/default.nix
-    #
-    # Системная часть FlClashX: сетевые capabilities для бинарников.
-    # HM-часть (autostart) — в home/settings/flclashx.nix
-
     { pkgs, inputs, ... }:
     {
       security.wrappers = {

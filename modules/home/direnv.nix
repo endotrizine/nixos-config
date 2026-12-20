@@ -1,4 +1,3 @@
-# было: home/settings/direnv.nix
 { ... }:
 {
   flake.modules.homeManager.common =

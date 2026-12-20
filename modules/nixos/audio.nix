@@ -1,4 +1,3 @@
-# было: system/modules/audio.nix
 { ... }:
 {
   flake.modules.nixos.common =

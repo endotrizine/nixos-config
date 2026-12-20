@@ -1,4 +1,3 @@
-# было: home/settings/discord.nix
 { ... }:
 {
   flake.modules.homeManager.common =
