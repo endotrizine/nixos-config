@@ -8,6 +8,10 @@
     import-tree.url = "github:vic/import-tree";
 
     catppuccin.url = "github:catppuccin/nix";
+    stylix = {
+      url = "github:nix-community/stylix/release-26.05";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     happ = {
       url = "github:NonExistPlayer/happ.nix";
       inputs.nixpkgs.follows = "nixpkgs"; # optional

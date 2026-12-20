@@ -9,7 +9,7 @@
         fontconfig
         dejavu_fonts
         liberation_ttf
-        nerd-fonts.jetbrains-mono
+        nerd-fonts.monaspace
         nerd-fonts.symbols-only
         twemoji-color-font
       ];

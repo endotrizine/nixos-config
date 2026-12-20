@@ -6,10 +6,7 @@
     {
       programs.kitty = {
         enable = true;
-        font = {
-          name = "JetBrains Mono Nerd Font";
-          size = 11;
-        };
+        font.size = 11;
         settings = {
           cursor_shape = "beam";
           cursor_trail = 1;

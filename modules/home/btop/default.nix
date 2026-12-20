@@ -1,11 +1,10 @@
-# было: modules/home/btop/default.nix
+# btop config is loaded as Home Manager settings so Stylix can set color_theme.
 { ... }:
 {
   flake.modules.homeManager.common =
-    # home/settings/btop/default.nix
     { ... }:
     {
-      xdg.configFile."btop/btop.conf".source = ./btop.conf;
-    }
-  ;
+      programs.btop.enable = true;
+      programs.btop.settings = builtins.fromTOML (builtins.readFile ./btop.conf);
+    };
 }

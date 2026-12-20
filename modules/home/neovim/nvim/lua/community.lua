@@ -2,7 +2,6 @@
 return {
   "AstroNvim/astrocommunity",
 
-  { import = "astrocommunity.colorscheme.catppuccin" },
   { import = "astrocommunity.utility.noice-nvim" },
 
   { import = "astrocommunity.pack.rust" },

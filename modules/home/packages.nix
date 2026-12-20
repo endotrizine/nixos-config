@@ -149,8 +149,7 @@
 
         # Theming / fonts
         nerd-fonts.monaspace
-        adw-gtk3
-        capitaine-cursors
+        # adw-gtk3
         bibata-cursors
         geist-font
 

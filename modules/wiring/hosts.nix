@@ -19,6 +19,7 @@ let
         config.flake.modules.nixos.common
         config.flake.modules.nixos."hosts/${hostName}"
         inputs.happ.nixosModules.default
+        inputs.stylix.nixosModules.stylix
         inputs.catppuccin.nixosModules.catppuccin
         inputs.home-manager.nixosModules.home-manager
         inputs.koala-clash.nixosModules.default
@@ -44,6 +45,7 @@ let
               config.flake.modules.homeManager.common
               config.flake.modules.homeManager."hosts/${hostName}"
               inputs.catppuccin.homeModules.catppuccin
+              inputs.noctalia.homeModules.default
               inputs.lazyvim.homeManagerModules.default
             ];
           };

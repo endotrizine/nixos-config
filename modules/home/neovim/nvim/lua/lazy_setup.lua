@@ -14,7 +14,7 @@ require("lazy").setup({
   { import = "community" },
   { import = "plugins" },
 } --[[@as LazySpec]], {
-  install = { colorscheme = { "catppuccin-nvim", "habamax" } },
+  install = { colorscheme = { "habamax" } },
   ui = { backdrop = 100 },
   -- Конфиг лежит в /nix/store (только чтение), поэтому lock хранится в data
   lockfile = vim.fn.stdpath "data" .. "/lazy-lock.json",

@@ -56,7 +56,6 @@
       environment.sessionVariables = {
         GDK_DEBUG = "portals";
         GTK_USE_PORTAL = "1";
-        QT_QPA_PLATFORMTHEME = "xdgdesktopportal";
       };
 
       environment.etc."xdg/xdg-desktop-portal-termfilechooser/config".text = ''

@@ -14,10 +14,6 @@
         configurationLimit = 10;
       };
 
-      catppuccin.grub = {
-        enable = true;
-        flavor = "mocha";
-      };
 
       boot.plymouth = {
         enable = true;
